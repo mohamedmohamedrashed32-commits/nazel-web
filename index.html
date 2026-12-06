@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نزّل — Nazel</title>
+<meta name="description" content="نزّل ملفات من المتصفح على طول. لينك مباشر، تنزيل على موبايلك.">
+<meta name="theme-color" content="#070a12">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<main class="wrap">
+  <header class="top">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/>
+      </svg>
+    </div>
+    <div class="brand">
+      <h1>نزّل</h1>
+      <p class="sub">Nazel · تنزيل من المتصفح</p>
+    </div>
+  </header>
+
+  <section class="card">
+    <label for="url">حطّ اللينك هنا</label>
+    <div class="field">
+      <input id="url" type="url" inputmode="url" dir="ltr" placeholder="https://example.com/file.mp4"
+             autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+      <button id="paste" class="ghost" type="button">لصق</button>
+    </div>
+    <div id="chip" class="chip" hidden><span class="dot"></span><span id="chipText"></span></div>
+    <button id="go" class="primary" type="button">نزّل</button>
+    <button id="demo" class="linkbtn" type="button">جرّب على ملف تجريبي صغير</button>
+  </section>
+
+  <section id="status" class="status" hidden aria-live="polite"></section>
+
+  <section class="card info">
+    <h2>إيه اللي بيشتغل هنا؟</h2>
+    <ul class="facts">
+      <li><b>بيشتغل:</b> لينك مباشر لملف — فيديو mp4، صوت mp3، صورة، PDF، ZIP — وأي لينك السيرفر بتاعه بيسمح للمتصفح يقراه.</li>
+      <li><b>مش بيشتغل:</b> يوتيوب وتيك توك وإنستجرام وفيسبوك. المتصفح مش مسموح له يقرا منهم، والموقع ده مالوش سيرفر يلف عليها. دي حاجة التطبيق.</li>
+    </ul>
+    <a class="app" href="https://github.com/mohamedmohamedrashed32-commits/media-downloader-mvp/releases/latest" target="_blank" rel="noopener">صفحة تطبيق نزّل (APK)</a>
+  </section>
+
+  <section id="historyWrap" class="card" hidden>
+    <h2>آخر التنزيلات</h2>
+    <ul id="history" class="history"></ul>
+    <p class="note">الملفات نفسها في مجلد Downloads على موبايلك.</p>
+  </section>
+
+  <footer class="foot">نزّل — الصفحة دي بتشتغل في المتصفح بس. مفيش سيرفر ومفيش رفع لأي حاجة.</footer>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
